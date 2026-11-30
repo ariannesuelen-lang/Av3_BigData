@@ -18,3 +18,6 @@ O estudo também envolve o tratamento e a limpeza da base, a aplicação de test
 **Atividade:** Trabalho Avaliativo – AV3  
 **Instituição:** Unijorge  
 **Ano:** 2026
+
+
+LINK DO VÍDEO: https://drive.google.com/file/d/1xaJ6p7VoxxboAY_lNXDGwrhWUxDNxMdi/view?usp=sharing
